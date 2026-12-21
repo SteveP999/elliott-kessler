@@ -103,7 +103,7 @@
     "album": "What I Do From Here",
     "trackNumber": 5,
     "albumOrder": 5,
-    "albumCover": "",
+    "albumCover": "images/covers/elliott-kessler-what-i-do-from-here-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/elliott-kessler-i-freeze-cover.png",
@@ -114,17 +114,21 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "elliott-kessler-dead-man-walking",
-    "num": "01",
+    "num": "06",
     "title": "Dead Man Walking",
     "artist": "Elliott Kessler",
     "album": "What I Do From Here",
-    "trackNumber": 99,
-    "albumOrder": 99,
-    "albumCover": "",
+    "trackNumber": 6,
+    "albumOrder": 6,
+    "albumCover": "images/covers/elliott-kessler-what-i-do-from-here-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/elliott-kessler-dead-man-walking-cover.png",
@@ -135,17 +139,21 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "elliott-kessler-bruises-on-my-memory",
-    "num": "01",
+    "num": "07",
     "title": "Bruises on my Memory",
     "artist": "Elliott Kessler",
     "album": "What I Do From Here",
-    "trackNumber": 99,
-    "albumOrder": 99,
-    "albumCover": "",
+    "trackNumber": 7,
+    "albumOrder": 7,
+    "albumCover": "images/covers/elliott-kessler-what-i-do-from-here-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/elliott-kessler-bruises-on-my-memory-cover.png",
@@ -156,6 +164,10 @@
     "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]
